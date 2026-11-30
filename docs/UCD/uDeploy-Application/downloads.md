@@ -2,6 +2,8 @@
 # Downloads
 
 To download the plug-in, click the following version-specific links.
+- [devops-deploy-uDeploy-Application-92.1195393.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-92.1195393.zip)
+- [devops-deploy-uDeploy-Application-91.1194960.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-91.1194960.zip)
 - [devops-deploy-uDeploy-Application-90.1183820.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-90.1183820.zip)
 - [devops-deploy-uDeploy-Application-89.1181334.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-89.1181334.zip)
 - [devops-deploy-uDeploy-Application-88.1179518.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-88.1179518.zip)
