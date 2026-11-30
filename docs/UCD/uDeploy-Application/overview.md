@@ -16,6 +16,12 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 ## Release Note
 
+### Version 92
+DT508810 - Fix groovy lambda compatibility.
+
+### Version 91
+Update Apache Commons Codec to 1.23.0: Addresses CVE-2026-124077 and CVE-2026-119078.
+
 ### Version 90
 Run Application Process should detect if the process is canceled and set detailsLink.
 
