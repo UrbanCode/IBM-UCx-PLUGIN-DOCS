@@ -1,7 +1,7 @@
 # Downloads
 
 To download the plug-in, click the following version-specific links.
-
+- [devops-deploy-ExtArtRepo-19.1195388.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zOS-external-artifact-download/devops-deploy-ExtArtRepo-19.1195388.zip)
 - [devops-deploy-ExtArtRepo-18.1195067.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zOS-external-artifact-download/devops-deploy-ExtArtRepo-18.1195067.zip)
 - [devops-deploy-ExtArtRepo-17.1187409.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zOS-external-artifact-download/devops-deploy-ExtArtRepo-17.1187409.zip)
 - [devops-deploy-ExtArtRepo-16.1186873.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zOS-external-artifact-download/devops-deploy-ExtArtRepo-16.1186873.zip)

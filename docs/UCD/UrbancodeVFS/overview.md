@@ -20,6 +20,14 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 ## History
 
+### Version 56
+
+* Clean up version deploy directory during zOS version download
+
+### Version 55
+
+* Update Apache Commons Codec to 1.23.0: Addresses CVE-2026-124077 and CVE-2026-119078.
+
 ### Version 54
 
 * Update Apache log4j to 2.26.1 for non-exploitable CVE-2026-49844

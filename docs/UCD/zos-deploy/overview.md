@@ -44,6 +44,10 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 ## History
 
+### Version 112
+
+* New plugin step to check if version artifacts are deployed to target
+
 ### Version 111
 
 * 111.1194947 - Removed Apache Commons Codec library: Addresses CVE-2026-124077 and CVE-2026-119078.
