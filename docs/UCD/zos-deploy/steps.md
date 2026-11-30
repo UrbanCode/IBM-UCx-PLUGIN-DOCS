@@ -377,3 +377,16 @@ Separate patterns and dataset/member names with newline character.
 * Specify `BUILD.JCL, ABC` to exclude member ABC in dataset BUILD.JCL.
 * Specify `/BUILD.*/` to exclude datasets that start with BUILD.
 * Specify `/.*JCL/,/(ABC|DEF)/` to exclude members ABC and DEF in any dataset that ends with JCL.
+
+## Is Version Artifacts Deployed To Target
+Check if the artifacts of a version are deployed to a target environment. The step sets the output property deployed to true or false based on the result.
+
+All the properties in the step are **hidden properties**
+
+| Name                 | Type   | Description                                                                     | Required |
+|----------------------|--------|---------------------------------------------------------------------------------|----------|
+| Deployment Base Path | String | The base location where deployment results and backups for rollback are stored. | Yes      |
+| Version Name         | String | Name of the version                                                             | Yes      |
+| Component Name       | String | Name of the component                                                           | Yes      |
+| Resource Id          | String | Resource Id                                                                     | Yes      |
+

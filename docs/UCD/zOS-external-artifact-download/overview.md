@@ -22,6 +22,10 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 ## History
 
+### Version 19
+
+* Clean up version deploy directory during zOS version download
+
 ### Version 18
 
 * Fixed security vulnerabilities CVE-2026-124077 and CVE-2026-119078
