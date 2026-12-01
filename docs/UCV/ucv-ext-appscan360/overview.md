@@ -6,7 +6,6 @@ The HCL Appscan360 (Appscan360) plug-in allows for integration with the HCL Apps
 
 ## Compatibility
 
-Must be running DevOps Velocity version 5.3.1 and later to use this plug-in.
 The table below lists the compatible versions of the HCL Appscan360 plug-in and HCL DevOps Velocity:
 
 | DevOps Velocity Version | HCL Appscan360 Plug-in Versions |
