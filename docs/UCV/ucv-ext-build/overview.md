@@ -11,7 +11,7 @@ The table below lists the compatible versions of the DevOps Build plug-in and IB
 
 | DevOps Velocity Version | DevOps Build Plug-in Versions |
 | --- | --- |
-| 5.3.1 or later | 1.1.11 |
+| 5.3.1 or later | 1.1.11, 1.1.12 |
 | 5.1.11 or later | 1.1.5, 1.1.10 |
 | 5.1.9 to 5.1.10 | 1.1.3, 1.1.2 |
 | 5.1.0 to 5.1.8 | 1.1.3, 1.1.2 |
@@ -22,10 +22,16 @@ IBM DevOps Velocity plug-in images are located in DockerHub and the IBM DevOps V
 
 ## History
 
+### Version 1.1.12
+* Enabled **Track retries and failure reasons** by default in the configuration so that when the Build integration is set up, retry details and failure reasons are automatically fetched and displayed in Loop.
+
+* **Note:** You must enable Track retries and failure reasons in the Build plugin configuration to view build execution insights when performing a manual integration.
 ### Version 1.1.11
 
 * **Enhancement**: Added requestedTime to release-events.builds to capture when a build was requested, complementing the existing build duration data.
 * This data enables analysis of CI queue wait time and build execution metrics.
+
+**Note:** You must enable Track retries and failure reasons in the Build plugin configuration to view build execution insights when performing a manual integration.
 
 ### Version 1.1.10
 
