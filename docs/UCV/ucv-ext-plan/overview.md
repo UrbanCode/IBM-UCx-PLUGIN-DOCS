@@ -41,6 +41,8 @@ DevOps Velocity plug-in images are located in DockerHub. To view available versi
 * Added release fields startDate, endDate, and releaseDate to provide release timeline information.
 * Added Components and Tags to provide additional work item classification and tracking details.
 
+* **NOTE:** After you upgrade the plug-in to version 1.2.17, you must run a full resynchronization to ensure that the new fields are added to the existing collections.
+
 ### Version 1.2.14
 
 * **Enhanced error diagnostics and failure reporting**: You can now troubleshoot failures more effectively with improved diagnostics.

@@ -12,7 +12,7 @@ The table below lists the compatible versions of the HCL Appscan360 plug-in and 
 | DevOps Velocity Version | HCL Appscan360 Plug-in Versions |
 | --- | --- |
 5.3.1 or later | 1.0.10, 1.0.11 |
-5.3.0 or later | 1.0.6 |
+5.3.0  | 1.0.6 |
 
 ## Versions
 
