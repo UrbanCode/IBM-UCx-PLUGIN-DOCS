@@ -46,7 +46,8 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 ### Version 112
 
-* New plugin step to check if version artifacts are deployed to target
+* 112.1195389 - New plugin step to check if version artifacts are deployed to target
+* 112.1195466 - Skip risky rollback check if rollback version is last deployed version
 
 ### Version 111
 
