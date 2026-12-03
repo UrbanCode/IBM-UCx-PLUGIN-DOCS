@@ -1,5 +1,5 @@
 
-# HCL ASoC plug-in for DevOps Deploy
+# HCL AppScan on Cloud (ASoC) plug-in for DevOps Deploy
 
 ## Overview
 
