@@ -24,7 +24,7 @@ No special steps are required for installation. See [Installing plug-ins in IBM 
 
 ### Version 17
 
-DT509054 - ODM Source Config Plugin – Import Fails Due to Existing File
+Fixed KNOWN-ISSUE DT509054 - Import Fails Due to Existing File
 
 ### Version 16
 
