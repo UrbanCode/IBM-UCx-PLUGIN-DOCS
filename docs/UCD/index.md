@@ -148,7 +148,7 @@ features:
   details: ""
   link: "ArtifactorySourceConfig/"
 -
-  title: ASOC
+  title: HCL AppScan on Cloud
   icon:
     light: "/runProcess-dark.png"
     dark: "/runProcess-white.png"
