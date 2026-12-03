@@ -9,7 +9,7 @@ The table below lists the compatible versions of the DevOps Control plug-in and 
 
 | DevOps Velocity Version | DevOps Control Plug-in Versions |
 | --- | --- |
-| 5.3.1 or later | 1.1.9 |
+| 5.3.1 or later | 1.1.9, 1.1.10 |
 | 5.1.9 to 5.3.0 | 1.1.7, 1.1.3, 1.1.1 |
 
 ## Versions
@@ -17,6 +17,12 @@ The table below lists the compatible versions of the DevOps Control plug-in and 
 IBM DevOps Velocity plug-in images are located in DockerHub. To view available versions, see the [UrbanCode DockerHub](https://hub.docker.com/r/urbancode/ucv-ext-control/tags).
 
 ## History
+
+### Version 1.1.10
+
+* **Enhanced pull request data with inline comments**: The Control plug-in now captures and displays inline comments added to pull request reviews, which provides better visibility into review discussions. 
+
+* **Note**: After you upgrade the plug-in to version 1.1.10, you must run a full resynchronization to ensure that the new fields are added to the existing collections.
 
 ### Version 1.1.9
 
