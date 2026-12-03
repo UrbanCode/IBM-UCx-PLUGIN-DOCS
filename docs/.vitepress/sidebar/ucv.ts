@@ -723,7 +723,6 @@ export const ucv: DefaultTheme.Sidebar = {
             items: [
                 { text: 'About', link: `/${VELOCITY_BASE_DIR}/ucv-ext-yaml-executor/` },
                 { text: 'Overview', link: `/${VELOCITY_BASE_DIR}/ucv-ext-yaml-executor/overview` },
-                { text: 'Usage', link: `/${VELOCITY_BASE_DIR}/ucv-ext-yaml-executor/usage` },
                 { text: 'Steps', link: `/${VELOCITY_BASE_DIR}/ucv-ext-yaml-executor/steps` },
                 { text: 'Downloads', link: `/${VELOCITY_BASE_DIR}/ucv-ext-yaml-executor/downloads` }
             ]
