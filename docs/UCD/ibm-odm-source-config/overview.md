@@ -30,6 +30,10 @@ ODM version 8.9.1 introduces a REST API which is used by version 10 of this plug
 
 ## History
 
+### Version 17
+
+DT509054 - ODM Source Config Plugin – Import Fails Due to Existing File
+
 ### Version 16
 
 RFE - DVOPS-I-903 - Enhance OAuth Authentication with Proxy Support
