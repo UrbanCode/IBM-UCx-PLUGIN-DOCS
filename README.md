@@ -39,6 +39,17 @@ This repository holds the IBM DevOps products plugin documentation. The static s
    npm run docs:build
 ```
 
+## Search scope
+
+Selecting a product from the Product menu opens its documentation and scopes local
+search to that product: DevOps Build (`UCB/`), DevOps Deploy (`UCD/`), DevOps Release
+(`UCR/`), or DevOps Velocity (`UCV/`). The scope follows the current page, including
+direct links to plugin documentation. Search on the homepage and other pages
+outside these product directories includes all products.
+
+The Product dropdown label displays the current product on desktop and mobile,
+and returns to "Product" on pages outside the product directories.
+
 ## Terms and Conditions
 
 **Please read the Terms and Conditions documents before downloading.**

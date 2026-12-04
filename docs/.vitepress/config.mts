@@ -4,7 +4,7 @@ import { ucb } from './sidebar/ucb';
 import { ucd } from './sidebar/ucd';
 import { ucr } from './sidebar/ucr';
 import { ucv } from './sidebar/ucv';
-import { indexTokenize, searchTokenize } from './searchUtils';
+import { filterSearchByProduct, indexTokenize, searchTokenize } from './searchUtils';
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -21,13 +21,15 @@ export default defineConfig({
   },
   themeConfig: {
     nav: [{
-      text: 'Product',
-      items: [
-        { text: 'DevOps Build', link: `/${BUILD_BASE_DIR}/index.md` },
-        { text: 'DevOps Deploy', link: `/${DEPLOY_BASE_DIR}/index.md` },
-        { text: 'DevOps Release', link: `/${RELEASE_BASE_DIR}/index.md` },
-        { text: 'DevOps Velocity', link: `/${VELOCITY_BASE_DIR}/index.md` }
-      ]
+      component: 'ProductMenu',
+      props: {
+        items: [
+          { text: 'DevOps Build', link: `/${BUILD_BASE_DIR}/index.md` },
+          { text: 'DevOps Deploy', link: `/${DEPLOY_BASE_DIR}/index.md` },
+          { text: 'DevOps Release', link: `/${RELEASE_BASE_DIR}/index.md` },
+          { text: 'DevOps Velocity', link: `/${VELOCITY_BASE_DIR}/index.md` }
+        ]
+      }
     }],
     editLink: {
       pattern: 'https://github.com/UrbanCode/IBM-UCx-PLUGIN-DOCS/edit/main/docs/:path'
@@ -37,7 +39,11 @@ export default defineConfig({
       options: {
         miniSearch: {
           options: { tokenize: indexTokenize },
-          searchOptions: { tokenize: searchTokenize, fuzzy: false }
+          searchOptions: {
+            tokenize: searchTokenize,
+            fuzzy: false,
+            filter: filterSearchByProduct
+          }
         }
       }
     },
