@@ -14,3 +14,17 @@ export function searchTokenize(text: string): string[] {
 
   return text.split(/\s+/).filter(Boolean);
 }
+
+export function filterSearchByProduct(result: { id: string }): boolean {
+  if (typeof window === 'undefined') {
+    return true;
+  }
+
+  // Keep this callback self-contained: VitePress serializes it for the client.
+  const productPath = window.location.pathname.match(/^(.*?\/)(UCB|UCD|UCR|UCV)(?=\/|$)/);
+  if (!productPath) {
+    return true;
+  }
+
+  return result.id.startsWith(`${productPath[1]}${productPath[2]}/`);
+}
