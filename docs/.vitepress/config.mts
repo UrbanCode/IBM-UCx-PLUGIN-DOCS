@@ -20,9 +20,11 @@ export default defineConfig({
     assetsInclude: ['**/*.PNG', '**/*.png']
   },
   themeConfig: {
+    siteTitle: '',
     nav: [{
       text: 'Product',
       items: [
+        { text: 'Main page', link: '/' },
         { text: 'DevOps Build', link: `/${BUILD_BASE_DIR}/index.md` },
         { text: 'DevOps Deploy', link: `/${DEPLOY_BASE_DIR}/index.md` },
         { text: 'DevOps Release', link: `/${RELEASE_BASE_DIR}/index.md` },
