@@ -5,6 +5,7 @@ import { ucd } from './sidebar/ucd';
 import { ucr } from './sidebar/ucr';
 import { ucv } from './sidebar/ucv';
 import { indexTokenize, searchTokenize } from './searchUtils';
+import { addPluginUpdatedDates } from './pluginUpdates';
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -13,6 +14,9 @@ export default defineConfig({
   description: "UrbanCode related Plug-In documentation site",
   appearance: "dark",
   lastUpdated: true,
+  transformPageData(pageData) {
+    addPluginUpdatedDates(pageData);
+  },
   vite: {
     build: {
       chunkSizeWarningLimit: 6000, // Set your desired limit in KB
