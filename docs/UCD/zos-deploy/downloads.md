@@ -1,6 +1,7 @@
 # Downloads
 
 To download the plug-in, click the following version-specific links.
+- [devops-deploy-zos-deploy-112.1195653.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195653.zip)
 - [devops-deploy-zos-deploy-112.1195646.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195646.zip)
 - [devops-deploy-zos-deploy-112.1195466.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195466.zip)
 - [devops-deploy-zos-deploy-112.1195389.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195389.zip)
