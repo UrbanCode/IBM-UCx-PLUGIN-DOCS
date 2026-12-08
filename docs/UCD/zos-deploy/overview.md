@@ -48,6 +48,7 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 
 * 112.1195389 - New plugin step to check if version artifacts are deployed to target
 * 112.1195466 - Skip risky rollback check if rollback version is last deployed version
+* 112.1195646 - Fixed issue with moving Backup Dataset Properties XML file during backup
 
 ### Version 111
 
