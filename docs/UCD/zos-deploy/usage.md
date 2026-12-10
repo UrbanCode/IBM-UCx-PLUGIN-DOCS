@@ -217,6 +217,8 @@ Redundant versions are incremental versions that are replaced by one or more sub
 
 The **Remove Redundant Versions** plug-in step removes redundant versions from the inventory. On zOS USS, it deletes the redundant version's directory and its contents that was created when the version was deployed.
 
+This step uses `Days to Retain Versions` to filter redundant inventory entries by their creation timestamp. Only entries created before midnight the specified number of calendar days ago, in the server’s time zone, qualify. For example, an operation run on December 10 with `Days to Retain Versions` set to 7 selects redundant inventory entries created before December 3 at 00:00.
+
 ### Snapshots
 
 Redundant versions are excluded when you create a snapshot. This exclusion prevents unnecessary promotion of incremental versions to subsequent environments. To include redundant versions in a snapshot, edit the snapshot to add the redundant versions.

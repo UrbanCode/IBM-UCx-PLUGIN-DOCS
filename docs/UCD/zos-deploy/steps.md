@@ -152,6 +152,8 @@ Remove all versions in an environment.
 | Dry Run                 | Boolean | Select to specify a dry run, which does not delete versions. Instead, the versions to be deleted are written to the output log for verification. | No       |
 | Days to Retain Versions | Integer | If set to greater than 0, version will be removed from inventory only if created more than this many days ago.                                   | No       |
 
+This step uses `Days to Retain Versions` to filter inventory entries by their creation timestamp. Only entries created before midnight the specified number of calendar days ago, in the server’s time zone, qualify. For example, an operation run on December 10 with `Days to Retain Versions` set to 7 selects inventory entries created before December 3 at 00:00.
+
 ## Remove Redundant Versions
 
 Remove redundant versions in an environment. Redundant versions are versions that are completely replaced by subsequent versions.
@@ -160,6 +162,8 @@ Remove redundant versions in an environment. Redundant versions are versions tha
 |-------------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------|
 | Dry Run                 | Boolean | Select to specify a dry run, which does not delete versions. Instead, the versions to be deleted are written to the output log for verification. | No       |
 | Days to Retain Versions | Integer | If set to greater than 0, version will be removed from inventory only if created more than this many days ago.                                   | No       |
+
+This step uses `Days to Retain Versions` to filter redundant inventory entries by their creation timestamp. Only entries created before midnight the specified number of calendar days ago, in the server’s time zone, qualify. For example, an operation run on December 10 with `Days to Retain Versions` set to 7 selects redundant inventory entries created before December 3 at 00:00.
 
 ## Replace Tokens MVS
 
