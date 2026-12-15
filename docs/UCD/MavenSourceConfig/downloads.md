@@ -3,6 +3,8 @@
 
 To download the plug-in, click the following version-specific links.
 
+- [devops-deploy-MavenSourceConfig-32.1195524.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/MavenSourceConfig/devops-deploy-MavenSourceConfig-32.1195524.zip)
+- [devops-deploy-MavenSourceConfig-31.1194956.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/MavenSourceConfig/devops-deploy-MavenSourceConfig-31.1194956.zip)
 - [ucd-MavenSourceConfig-30.1167665.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/MavenSourceConfig/ucd-MavenSourceConfig-30.1167665.zip)
 - [ucd-MavenSourceConfig-29.1164986.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/MavenSourceConfig/ucd-MavenSourceConfig-29.1164986.zip)
 - [ucd-MavenSourceConfig-28.1155760.zip](https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/MavenSourceConfig/ucd-MavenSourceConfig-28.1155760.zip)

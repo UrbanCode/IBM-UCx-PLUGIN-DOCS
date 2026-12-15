@@ -25,6 +25,14 @@ This plug-in is installed when installing IBM DevOps Deploy. When new plug-in ve
 
 ## History
 
+### Version 32
+
+* Reduce calls to the server when checking for existing component versions during import.
+
+### Version 31
+
+* Update Apache Commons Codec to 1.23.0: Addresses CVE-2026-124077 and CVE-2026-119078.
+
 ### Version 30
 
 * Add support to allow pass certificates with client.
