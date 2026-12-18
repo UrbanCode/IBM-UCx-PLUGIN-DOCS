@@ -43,7 +43,7 @@ features:
   details: "Community Plugin"
   link: "7-zip/"
 -
-  title: AccuRev Source Config
+  title: AccuRev (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -141,7 +141,7 @@ features:
   details: ""
   link: "Artifactory/"
 -
-  title: Artifactory Source Config
+  title: Artifactory (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -176,7 +176,7 @@ features:
   details: "Partner Plugin"
   link: "avnet-talos/"
 -
-  title: Azure DevOps Source Config
+  title: Azure DevOps (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -197,7 +197,7 @@ features:
   details: "Community Plugin"
   link: "box/"
 -
-  title: CA (formerly Harvest) Source Config
+  title: CA (formerly Harvest) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -267,7 +267,7 @@ features:
   details: "Partner Plugin"
   link: "datical-db/"
 -
-  title: Dimensions Source Config
+  title: Dimensions (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -288,14 +288,14 @@ features:
   details: ""
   link: "docker-compose/"
 -
-  title: Docker Registry Source Config
+  title: Docker Registry (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "DockerSourceConfig/"
 -
-  title: Devops Plan Source Config
+  title: Devops Plan (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -309,14 +309,14 @@ features:
   details: ""
   link: "F5/"
 -
-  title: File System Source Config
+  title: File System (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "FileSystemSourceConfig/"
 -
-  title: File System (Versioned) Source Config
+  title: File System (Versioned) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -337,7 +337,7 @@ features:
   details: ""
   link: "FileNet-CaseManager/"
 -
-  title: Git Source Config
+  title: Git (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -358,14 +358,14 @@ features:
   details: ""
   link: "gitlab-generic-packages/"
 -
-  title: GitLab Generic Packages Source Config
+  title: GitLab Generic Packages (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "gitlab-sourceconfig-generic-packages/"
 -
-  title: GitHub Release Source Config
+  title: GitHub Release (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -512,7 +512,7 @@ features:
   details: ""
   link: "bluemix-autoscale/"
 -
-  title: IBM Business Process Manager (WebSphere BPM) Source Config
+  title: IBM Business Process Manager (WebSphere BPM) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -694,7 +694,7 @@ features:
   details: ""
   link: "ibm-odm/"
 -
-  title: IBM Operational Decision Manager (ODM) Source Config
+  title: IBM Operational Decision Manager (ODM) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -708,7 +708,7 @@ features:
   details: ""
   link: "RAM/"
 -
-  title: IBM Rational Asset Manager Source Config
+  title: IBM Rational Asset Manager (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -722,7 +722,7 @@ features:
   details: "Community Plugin"
   link: "ibm-rational-automation-framework-for-websphere/"
 -
-  title: IBM Rational ClearCase Source Config
+  title: IBM Rational ClearCase (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -771,7 +771,7 @@ features:
   details: ""
   link: "ibm-rational-team-concert-build/"
 -
-  title: IBM Rational Team Concert Source Config
+  title: IBM Rational Team Concert (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -820,7 +820,7 @@ features:
   details: "Community Plugin"
   link: "ibm-sterling-b2b-integrator/"
 -
-  title: IBM DevOps Build Source Config
+  title: IBM DevOps Build (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1079,7 +1079,7 @@ features:
   details: "Community Plugin"
   link: "logigear-testarchitect/"
 -
-  title: Maven Source Config
+  title: Maven (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1170,7 +1170,7 @@ features:
   details: ""
   link: "MSI/"
 -
-  title: Microsoft TFS (Team Foundation Server) Source Config
+  title: Microsoft TFS (Team Foundation Server) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1184,7 +1184,7 @@ features:
   details: ""
   link: "plugin-air-TFS-WorkItems/"
 -
-  title: Microsoft TFS (Team Foundation Server) Source Config
+  title: Microsoft TFS (Team Foundation Server) (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1226,7 +1226,7 @@ features:
   details: ""
   link: "mulesoft/"
 -
-  title: NPM Source Config
+  title: NPM (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1247,14 +1247,14 @@ features:
   details: ""
   link: "nexus/"
 -
-  title: Nexus Repository Manager V3 Source Config
+  title: Nexus Repository Manager V3 (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "sourceconfig-nexus-v3/"
 -
-  title: Nexus Source Config
+  title: Nexus (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1275,14 +1275,14 @@ features:
   details: "Community Plugin"
   link: "node-js/"
 -
-  title: NuGet Source Config
+  title: NuGet (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "nuget-source-config/"
 -
-  title: OpenShift Source Config
+  title: OpenShift (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1352,14 +1352,14 @@ features:
   details: ""
   link: "WLDeploy/"
 -
-  title: PVCS Source Config
+  title: PVCS (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
   details: ""
   link: "PvcsSourceConfig/"
 -
-  title: Perforce Helix Source Config
+  title: Perforce Helix (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1478,7 +1478,7 @@ features:
   details: "Community Plugin"
   link: "slack/"
 -
-  title: Subversion Source Config
+  title: Subversion (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1513,7 +1513,7 @@ features:
   details: "Partner Plugin"
   link: "tibco/"
 -
-  title: TeamCity Source Config
+  title: TeamCity (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
@@ -1611,7 +1611,7 @@ features:
   details: ""
   link: "zos-ftp/"
 -
-  title: z/OS File Source Config
+  title: z/OS File (Source Config)
   icon:
     light: "/configure-dark.png"
     dark: "/configure-white.png"
