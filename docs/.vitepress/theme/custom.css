@@ -1,3 +1,27 @@
+.plugin-source-config,
+.plugin-automation,
+.plugin-utility {
+  color: #8a5a00;
+  font-weight: 600;
+}
+
+.dark .plugin-source-config,
+.dark .plugin-automation,
+.dark .plugin-utility {
+  color: #e3b341;
+}
+
+.plugin-community,
+.plugin-partner {
+  color: #8250df;
+  font-weight: 600;
+}
+
+.dark .plugin-community,
+.dark .plugin-partner {
+  color: #d2a8ff;
+}
+
 .plugin-last-updated {
   color: #0969da;
   font-weight: 600;
