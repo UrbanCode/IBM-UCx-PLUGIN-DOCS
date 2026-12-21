@@ -17,6 +17,16 @@ const updatedDates = new Map<string, string>();
 
 const LAST_UPDATED_PATTERN = /(?:<br>)?(?:<span class="plugin-last-updated">)?Last updated: .+$/;
 
+type PluginDetailTag = '#sourceconfig' | '#automation' | '#partner' | '#community' | '#utility';
+
+const PLUGIN_DETAIL_TAGS: Record<PluginDetailTag, string> = {
+  '#sourceconfig': '<span class="plugin-source-config">Source Config Plugin</span>',
+  '#automation': '<span class="plugin-automation">Automation Plugin</span>',
+  '#partner': '<span class="plugin-partner">Partner Plugin</span>',
+  '#community': '<span class="plugin-community">Community Plugin</span>',
+  '#utility': '<span class="plugin-utility">Utility</span>'
+};
+
 const DATE_FORMATTER = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
   month: 'long',
@@ -29,6 +39,28 @@ function formatDisplayDate(isoDate: string): string {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate;
   const [year, month, day] = isoDate.split('-').map(Number);
   return DATE_FORMATTER.format(new Date(Date.UTC(year, month - 1, day)));
+}
+
+function isPluginDetailTag(tag: string): tag is PluginDetailTag {
+  return Object.prototype.hasOwnProperty.call(PLUGIN_DETAIL_TAGS, tag);
+}
+
+function formatPluginDetails(details: string | undefined): string | undefined {
+  if (!details) return details;
+
+  const normalizedDetails = Object.entries(PLUGIN_DETAIL_TAGS).reduce(
+    (text, [tag, markup]) => text.split(markup).join(tag),
+    details
+  );
+
+  return normalizedDetails.split(/(?:\r?\n|<br>)+/i).map((tag) => {
+    const trimmedTag = tag.trim();
+    if (isPluginDetailTag(trimmedTag)) return PLUGIN_DETAIL_TAGS[trimmedTag];
+    if (trimmedTag.startsWith('#')) {
+      throw new Error(`Unknown plug-in detail tag: ${trimmedTag}`);
+    }
+    return trimmedTag;
+  }).join('<br>');
 }
 
 type PluginFeature = {
@@ -101,7 +133,10 @@ export function addPluginUpdatedDates(pageData: ProductPageData): void {
     // this function for the same page data (e.g. dev server rebuilds) stays
     // idempotent instead of accumulating duplicate "Last updated" entries.
     const baseDetails = feature.details?.replace(LAST_UPDATED_PATTERN, '').trim();
-    feature.details = [baseDetails, `<span class="plugin-last-updated">Last updated: ${formatDisplayDate(updatedDate)}</span>`]
+    const detailsWithPluginType = productDirectory === DEPLOY_BASE_DIR
+      ? formatPluginDetails(baseDetails)
+      : baseDetails;
+    feature.details = [detailsWithPluginType, `<span class="plugin-last-updated">Last updated: ${formatDisplayDate(updatedDate)}</span>`]
       .filter(Boolean)
       .join('<br>');
   }
