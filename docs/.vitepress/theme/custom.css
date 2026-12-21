@@ -1,0 +1,8 @@
+.plugin-last-updated {
+  color: #0969da;
+  font-weight: 600;
+}
+
+.dark .plugin-last-updated {
+  color: #79c0ff;
+}

@@ -15,7 +15,7 @@ const UNKNOWN_DATE_LABEL = 'unknown';
 
 const updatedDates = new Map<string, string>();
 
-const LAST_UPDATED_PATTERN = /(?:<br>)?Last updated: .+$/;
+const LAST_UPDATED_PATTERN = /(?:<br>)?(?:<span class="plugin-last-updated">)?Last updated: .+$/;
 
 const DATE_FORMATTER = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
@@ -101,7 +101,7 @@ export function addPluginUpdatedDates(pageData: ProductPageData): void {
     // this function for the same page data (e.g. dev server rebuilds) stays
     // idempotent instead of accumulating duplicate "Last updated" entries.
     const baseDetails = feature.details?.replace(LAST_UPDATED_PATTERN, '').trim();
-    feature.details = [baseDetails, `Last updated: ${formatDisplayDate(updatedDate)}`]
+    feature.details = [baseDetails, `<span class="plugin-last-updated">Last updated: ${formatDisplayDate(updatedDate)}</span>`]
       .filter(Boolean)
       .join('<br>');
   }
