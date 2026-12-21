@@ -9,10 +9,11 @@ The utility includes these commands.
 
 ## Compatibility
 
-Upgrade Genie requires Java 11 or later.
+Upgrade Genie performs validations for target DevOps Deploy versions 8.0.0, 8.0.1, 8.1.0, 8.1.1, 8.1.2, 8.2.0, 8.2.1, 8.2.2 and 8.3.0.
 
-The compatibility matrices included with the current source contain target data for DevOps Deploy versions 8.0.0, 8.0.1, 8.1.0, 8.1.1, 8.1.2, 8.2.0, 8.2.1, 8.2.2 and 8.3.0. The server and agent checks use their respective matrices.
+## Prerequisites
 
+Upgrade Genie requires Java 11 or later added to the system PATH environment variable.
 
 ## Installation
 

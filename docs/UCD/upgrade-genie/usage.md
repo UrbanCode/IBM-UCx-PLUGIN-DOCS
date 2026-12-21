@@ -19,7 +19,7 @@ upgrade-genie check-agent --help
 
 ## Checking a server
 
-Run the command on the host whose operating system and Java runtime you want to check. Provide the path to the DevOps Deploy server installation and the target upgrade version.
+Run the command on the DevOps Deploy server host whose operating system and Java runtime you want to check. Provide the path to the DevOps Deploy server installation and the target upgrade version. In case of DevOps Dploy in a High Availability setup with multiple servers, the tool should be run on each DevOps Deploy server host which is part of the cluster to check its compatibility.
 
 ```sh
 upgrade-genie check-server --installed-server-path <server-installation-path> --target-upgrade-version <version>
@@ -31,7 +31,7 @@ For example:
 upgrade-genie check-server --installed-server-path /opt/ibm-ucd/server --target-upgrade-version 8.2.2
 ```
 
-The target version must be in `X.Y.Z` or `X.Y.Z.W` format and must exist in the bundled server compatibility matrix. The command reports detected operating system and Java details, compatibility results, and exits with a nonzero status if a check fails.
+The target version must be in `X.Y.Z` or `X.Y.Z.W` format and must be supported by the tool. The command reports detected operating system and Java details, compatibility results, and exits with a nonzero status if a check fails.
 
 
 ## Checking agents
@@ -67,5 +67,3 @@ On Windows:
 ```bat
 upgrade-genie-1.0\bin\upgrade-genie.bat --help
 ```
-
-Java 11 or later must be installed.
