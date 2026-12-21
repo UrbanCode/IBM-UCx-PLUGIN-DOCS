@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { defineComponent, h } from 'vue'
 import ProductTitle from './ProductTitle'
+import './custom.css'
 
 export default {
   extends: DefaultTheme,
