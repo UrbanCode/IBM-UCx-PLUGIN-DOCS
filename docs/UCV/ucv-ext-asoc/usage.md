@@ -196,8 +196,60 @@ We are capturing it from **comments**.
 2. Create a PR for this work item in control
 3. As we merge the PR in Control , as part of the test data requirement , SAST scans are triggered.
 4. In Measure, The details of SAST scan can be seen in VSM with respect to the corresponding work item and also the insights
-**Note :** The SAST data will not be used for Gating 
 
+**Example:**
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://DevOpsvelocity.com/control/a1407teamauto/b1407loopauto/pulls/63\" }"
+
+#### Verification steps for SCA scan
+
+* Log in to your ASoC account.
+* Select the application for which you want to execute the SCA scan.
+* Navigate to the application and select Create Scan.
+* Select SCA.
+* Configure the scan as required and trigger the scan.
+* Wait until the SCA scan execution is completed successfully.
+* Once the scan is completed, the plugin fetches and ingests the SCA scan results into Velocity.
+* Log in to Velocity and navigate to Insights.
+* Open an existing dashboard or create a new dashboard.
+* Select Add Metric.
+* Choose Software Composition Analysis.
+* Add the metric to the dashboard. The corresponding SCA charts should now be visible with the ingested scan results.
+
+#### Verification steps for IAST scan
+
+* Log in to your ASoC account.
+* Select the application for which you want to execute the IAST scan.
+* Navigate to the application and select Create Scan.
+* Select IAST. Follow the instructions provided by ASoC to configure and run the IAST scan.
+* Select your preferred IAST agent and trigger the scan.
+* The IAST agent runs continuously and remains in the running state until it is manually stopped.
+* Once the agent is stopped, the collected IAST scan results are synchronized and ingested into Velocity, where they become available in Insights.
+* Log in to Velocity and navigate to Insights.
+* Open an existing dashboard or create a new dashboard.
+* Select Add Metric.
+* Choose Interactive Application Security Testing.
+* Add the metric to the dashboard. The corresponding IAST charts should now be visible with the ingested scan results.
+
+#### Verification steps for SBOM
+
+Software Bill of Materials (SBOM) support is available from plug-in version 1.0.10. The plug-in retrieves SBOM data (SPDX format) from ASoC scans and ingests it into DevOps Velocity. The SBOM data includes package, library, and license information for the application's software components.
+
+**Prerequisites**
+* The ASoC integration is configured, and the **ASoC Application** property matches the application name in ASoC.
+* At least one scan for the application has completed in ASoC, and the scan data is synced to DevOps Velocity.
+
+**Steps**
+1. Open the **Software Bill of Materials** report in DevOps Velocity.
+2. In the **Run Report** dialog box, select values for the following required fields:
+    * **Pipeline** - The pipeline that contains the application.
+    * **Application** - The application for which you want to generate the SBOM.
+    * **Stage** - The pipeline stage (environment) for which you want to generate the SBOM.
+3. Click **Confirm** to run the report.
+4. Verify that the SBOM report is generated and lists the software components (packages, libraries, and licenses) and their associated vulnerabilities for the selected application and stage.
+
+![images/SBOM_Run_Report.png](images/SBOM_Run_Report.png)
+
+**Note:** Click **Set as Default** in the **Run Report** dialog box to reuse the selected Pipeline, Application, and Stage values the next time that you run the report.
 ### HCL AppScan on Cloud configuration properties
 
 | Name | Type | Description | Required | Property Name |
@@ -222,7 +274,7 @@ The following sample code can be used as a template to define the integration wi
 
 "integrations": [
   {
-    "type": "asocPlugin",
+    "type": "ucv-ext-asoc",
     "tenant_id": "",
     "name": "",
     "properties":{

@@ -194,6 +194,45 @@ we are capturing it from **comments**.
 **Example:** 
  "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\"}"
 
+#### Verification steps for SAST Scan
+1. Create a Work item in the Plan
+2. Create a PR for this work item in control
+3. As we merge the PR in Control , as part of the test data requirement , SAST scans are triggered.
+4. In Measure, The details of SAST scan can be seen in VSM with respect to the corresponding work item and also the insights
+
+**Example:**
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://DevOpsvelocity.com/control/a1407teamauto/b1407loopauto/pulls/63\" }"
+
+#### Verification steps for SCA scan
+
+* Log in to your AppScan 360 account.
+* Select the application for which you want to execute the SCA scan.
+* Navigate to the application and select Create Scan.
+* Select SCA.
+* Configure the scan as required and trigger the scan.
+* Wait until the SCA scan execution is completed successfully.
+* Once the scan is completed, the plugin fetches and ingests the SCA scan results into Velocity.
+* Log in to Velocity and navigate to Insights.
+* Open an existing dashboard or create a new dashboard.
+* Select Add Metric.
+* Choose Software Composition Analysis.
+* Add the metric to the dashboard. The corresponding SCA charts should now be visible with the ingested scan results.
+
+#### Verification steps for IAST scan
+
+* Log in to your AppScan 360 account.
+* Select the application for which you want to execute the IAST scan.
+* Navigate to the application and select Create Scan.
+* Select IAST. Follow the instructions provided by AppScan 360 to configure and run the IAST scan.
+* Select your preferred IAST agent and trigger the scan.
+* The IAST agent runs continuously and remains in the running state until it is manually stopped.
+* Once the agent is stopped, the collected IAST scan results are synchronized and ingested into Velocity, where they become available in Insights.
+* Log in to Velocity and navigate to Insights.
+* Open an existing dashboard or create a new dashboard.
+* Select Add Metric.
+* Choose Interactive Application Security Testing.
+* Add the metric to the dashboard. The corresponding IAST charts should now be visible with the ingested scan results.
+
 #### Verification steps for SBOM
 
 Software Bill of Materials (SBOM) support is available from plug-in version 1.0.10. The plug-in retrieves SBOM data (SPDX format) from AppScan360 scans and ingests it into DevOps Velocity. The SBOM data includes package, library, and license information for the application's software components.
@@ -214,15 +253,6 @@ Software Bill of Materials (SBOM) support is available from plug-in version 1.0.
 ![images/SBOM_Run_Report.png](images/SBOM_Run_Report.png)
 
 **Note:** Click **Set as Default** in the **Run Report** dialog box to reuse the selected Pipeline, Application, and Stage values the next time that you run the report.
-
-#### Verification steps for SAST Scan
-1. Create a Work item in the Plan
-2. Create a PR for this work item in control
-3. As we merge the PR in Control , as part of the test data requirement , SAST scans are triggered.
-4. In Measure, The details of SAST scan can be seen in VSM with respect to the corresponding work item and also the insights
-
-**Example:**
- "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://DevOpsvelocity.com/control/a1407teamauto/b1407loopauto/pulls/63\" }"
 
 ### HCL AppScan on Cloud configuration properties
 
@@ -248,7 +278,7 @@ The following sample code can be used as a template to define the integration wi
 
 "integrations": [
   {
-    "type": "Appscan360Plugin",
+    "type": "ucv-ext-appscan360",
     "tenant_id": "",
     "name": "",
     "properties":{
@@ -261,7 +291,6 @@ The following sample code can be used as a template to define the integration wi
  }
 ]
 ```
-
 ## Troubleshooting
 
  **Certificate Issue**
