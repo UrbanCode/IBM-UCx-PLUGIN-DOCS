@@ -51,6 +51,7 @@ No special steps are required for installation. See [Installing plug-ins in DevO
 * 112.1195646 - Fixed DT509605 - Issue with moving Backup Dataset Properties XML file during backup
 * 112.1195653 - Fixed redeployment failure for incremental version with container filters
 * 112.1195700 - Added support for alias dataset for v2 package format deployments
+* 112.1195876 - Fixed DT510759 - Restore Backup Datasets step fails with backup zip does not exist
 
 ### Version 111
 
