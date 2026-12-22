@@ -192,7 +192,7 @@ End-to-End Validation Steps for Appscan360 Integration
 we are capturing it from **comments**.
 
 **Example:** 
- "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://10.134.119.143.nip.io/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\"}"
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\"}"
 
 #### Verification steps for SBOM
 
@@ -222,7 +222,7 @@ Software Bill of Materials (SBOM) support is available from plug-in version 1.0.
 4. In Measure, The details of SAST scan can be seen in VSM with respect to the corresponding work item and also the insights
 
 **Example:**
- "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://10.134.119.143.nip.io/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://10.134.119.42.nip.io/control/a1407teamauto/b1407loopauto/pulls/63\" }"
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://DevOpsvelocity.com/control/a1407teamauto/b1407loopauto/pulls/63\" }"
 
 ### HCL AppScan on Cloud configuration properties
 
