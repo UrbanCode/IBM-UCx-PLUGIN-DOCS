@@ -31,7 +31,7 @@ For example:
 upgrade-genie check-server --installed-server-path /opt/ibm-ucd/server --target-upgrade-version 8.2.2
 ```
 
-The target version must be in `X.Y.Z` or `X.Y.Z.W` format and must be supported by the tool. The command reports detected operating system and Java details, compatibility results, and exits with a nonzero status if a check fails.
+The target version must be in `v.r.m` or `v.r.m.f` format and must be supported by the tool. The command reports detected operating system and Java details, compatibility results, and exits with a nonzero status if a check fails.
 
 
 ## Checking agents
