@@ -192,28 +192,7 @@ End-to-End Validation Steps for Appscan360 Integration
 we are capturing it from **comments**.
 
 **Example:** 
- "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://10.134.119.143.nip.io/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\"}"
-
-#### Verification steps for SBOM
-
-Software Bill of Materials (SBOM) support is available from plug-in version 1.0.10. The plug-in retrieves SBOM data (SPDX format) from AppScan360 scans and ingests it into DevOps Velocity. The SBOM data includes package, library, and license information for the application's software components.
-
-**Prerequisites**
-* The Appscan360 integration is configured, and the **Appscan360 Application** property matches the application name in AppScan360.
-* At least one scan for the application has completed in AppScan360, and the scan data is synced to DevOps Velocity.
-
-**Steps**
-1. Open the **Software Bill of Materials** report in DevOps Velocity.
-2. In the **Run Report** dialog box, select values for the following required fields:
-    * **Pipeline** - The pipeline that contains the application.
-    * **Application** - The application for which you want to generate the SBOM.
-    * **Stage** - The pipeline stage (environment) for which you want to generate the SBOM.
-3. Click **Confirm** to run the report.
-4. Verify that the SBOM report is generated and lists the software components (packages, libraries, and licenses) and their associated vulnerabilities for the selected application and stage.
-
-![images/SBOM_Run_Report.png](images/SBOM_Run_Report.png)
-
-**Note:** Click **Set as Default** in the **Run Report** dialog box to reuse the selected Pipeline, Application, and Stage values the next time that you run the report.
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\"}"
 
 #### Verification steps for SAST Scan
 1. Create a Work item in the Plan
@@ -222,7 +201,60 @@ Software Bill of Materials (SBOM) support is available from plug-in version 1.0.
 4. In Measure, The details of SAST scan can be seen in VSM with respect to the corresponding work item and also the insights
 
 **Example:**
- "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://10.134.119.143.nip.io/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://10.134.119.42.nip.io/control/a1407teamauto/b1407loopauto/pulls/63\" }"
+ "Comment": "{\"id\":\"ucd\",\"commitsha\":\"1.0-696\",\"buildurl\":\"https://DevOpsvelocity.com/build/tasks/project/BuildLifeTasks/viewBuildLife?buildLifeId=696\",\"env\":\"a3004teamauto~a3004loopauto:A3004LOOPAUTO-DEV-ENV\",\"prurl\":\"https://DevOpsvelocity.com/control/a1407teamauto/b1407loopauto/pulls/63\" }"
+
+#### Verification steps for SCA scan
+
+* Log in to your Appscan360 account.
+* Select the application for which you want to execute the SCA scan.
+* Navigate to the application and select Create Scan.
+* Select SCA.
+* Configure the scan as required and trigger the scan.
+* **Note:** Wait until the SCA scan execution is completed successfully.
+* After the scan is completed, the plugin fetches and ingests the SCA scan results into Velocity.
+* Log in to Velocity and navigate to Insights.
+* Open an existing dashboard or create a new dashboard.
+* Click **Add Metric** and select **Software Composition Analysis**.
+* Add the metric to the dashboard. 
+* **Note:** The corresponding SCA charts should now be visible with the ingested scan results.
+
+#### Verification steps for IAST scan
+
+* Log in to your Appscan360 account.
+* Select the application for which you want to execute the IAST scan.
+* Navigate to the application and select Create Scan.
+* Select IAST. 
+* Follow the instructions provided by Appscan360 to configure and run the IAST scan.
+* Select your preferred IAST agent and trigger the scan.
+* **Note:** The IAST agent runs continuously and remains running until it is manually stopped.
+* Log in to Velocity and navigate to Insights after the agent is stopped and the collected IAST scan results are synchronized and ingested.
+* Open an existing dashboard or create a new dashboard.
+* Click **Add Metric** and select **Interactive Application Security Testing**.
+* Add the metric to the dashboard.
+* **Note:** The corresponding IAST charts should now be visible with the ingested scan results.
+
+#### Verification steps for SBOM
+
+Software Bill of Materials (SBOM) support is available from plug-in version 1.0.10. The plug-in retrieves SBOM data (SPDX format) from Appscan360 scans and ingests it into DevOps Velocity. The SBOM data includes package, library, and license information for the application's software components.
+
+**Prerequisites**
+* The Appscan360 integration is configured, and the **Appscan360 Application** property was matched to the application name in Appscan360.
+* At least one scan for the application was completed in Appscan360, and the scan data was synced to DevOps Velocity.
+
+**Steps**
+1. In Velocity, click **Insights > Reports**.
+2. Select the **Software bill of materials** field under the **Report Templates**. 
+3. Click **Run Report** to open the **RUN REPORT** window.
+4. In the Run Report dialog box, select values for the following required fields:
+  * **Pipeline** - The pipeline that contains the application.
+  * **Application** - The application for which you want to generate the SBOM.
+  * **Stage** - The pipeline stage (environment) for which you want to generate the SBOM.
+5. Click Confirm to run the report.
+6. Verify that the SBOM report is generated and lists the software components (packages, libraries, and licenses) and their associated vulnerabilities for the selected application and stage.
+
+![images/SBOM_Run_Report.png](images/SBOM_Run_Report.png)
+
+**Note:** Click **Set as Default** in the **Run Report** dialog box to reuse the selected Pipeline, Application, and Stage values the next time that you run the report.
 
 ### HCL AppScan on Cloud configuration properties
 
@@ -248,7 +280,7 @@ The following sample code can be used as a template to define the integration wi
 
 "integrations": [
   {
-    "type": "Appscan360Plugin",
+    "type": "ucv-ext-appscan360",
     "tenant_id": "",
     "name": "",
     "properties":{
@@ -261,7 +293,6 @@ The following sample code can be used as a template to define the integration wi
  }
 ]
 ```
-
 ## Troubleshooting
 
  **Certificate Issue**
